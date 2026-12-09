@@ -1,7 +1,7 @@
 # Build Plan
 
 <!-- remaining-tally -->
-**Remaining:** AGENT 0 · AUTO 0 · HUMAN 0 · ADB 0 · **0 open**
+**Remaining:** AGENT 2 · AUTO 0 · HUMAN 0 · ADB 0 · **2 open**
 <!-- /remaining-tally -->
 > Open work only. Finished sprints: [COMPLETED_TASKS.md](COMPLETED_TASKS.md). Alignment: `docs/BOOTSTRAP_ALIGNMENT.md`.
 
@@ -36,6 +36,7 @@ Standing queue for This Computer. Rows: `🔲 [AGENT][LOCAL] … — scope: path
 
 <!-- local-agent-lane:begin -->
 - 🔲 [AGENT] Rebuild on .NET 8.0.34 SDK/runtime — scope: global.json,Directory.Build.props (news P1, 2026-11-13) https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/
+- 🔲 [AGENT] Move to .NET 10 LTS (net10.0/net10.0-windows, SDK 10.0.116+, Microsoft.* 10.0.16) and replace the 8.0.422 pins — scope: global.json,Directory.Build.props,.github/workflows/ (news P1, 2026-12-09) https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/
 <!-- local-agent-lane:end -->
 
 ### Cloud agent (Cursor Cloud)
